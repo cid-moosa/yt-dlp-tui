@@ -36,6 +36,9 @@ if !errorlevel! neq 0 (
     exit /b 1
 )
 
+:: Ensure we are running from the script directory (fixes path issues as Admin)
+cd /d "%~dp0"
+
 :: ============================================================
 :: FULLSCREEN + BANNER
 :: ============================================================

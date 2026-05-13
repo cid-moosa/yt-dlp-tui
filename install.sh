@@ -5,6 +5,9 @@
 # =============================================================================
 set -uo pipefail
 
+# Change to script directory
+cd "$(dirname "$0")" || exit
+
 # -- ANSI Colors (safe ASCII escapes) ----------------------------------------
 CY='\033[96m'; GR='\033[92m'; YE='\033[93m'
 RD='\033[91m'; MA='\033[95m'; RS='\033[0m'

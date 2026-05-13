@@ -7,13 +7,15 @@ A highly optimized, professional **Textual User Interface (TUI)** for `yt-dlp`. 
 The repository provides automated setup scripts that verify your environment, dynamically install dependencies (Python, FFmpeg, and yt-dlp binary if necessary), and safely configure the CLI environment.
 
 ### 🪟 Windows Setup
-Run this inside your command prompt or PowerShell:
+**⚠️ IMPORTANT:** You must run the installer as an Administrator!
+
+1. Open your Command Prompt or PowerShell as **Administrator**.
+2. Run these commands to clone and install:
 ```cmd
 git clone https://github.com/cid-moosa/yt-dlp-tui.git
 cd yt-dlp-tui
 install.bat
 ```
-*Note: Make sure to run `install.bat` as Administrator if it prompts you for privileges.*
 
 **To launch the dashboard later:**
 ```cmd
