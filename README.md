@@ -30,7 +30,7 @@ bash install.sh
 
 **To launch the dashboard later:**
 ```bash
-python3 app.py
+bash tui.sh
 ```
 
 ## ✨ Features

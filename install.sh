@@ -156,13 +156,14 @@ fi
 SCRIPT_PATH="$(realpath "$0" 2>/dev/null || readlink -f "$0" 2>/dev/null || echo "$0")"
 
 printf "${MA}  ------------------------------------------------------------------${RS}\n"
-read -rp "  Do you want to remove the installation files? (y/n): " CHOICE
+read -rp "  Do you want to remove the installation files? [Y/n]: " CHOICE
+CHOICE=${CHOICE:-y}
 printf "\n"
 
 SELF_DELETE=false
 if [[ "$CHOICE" =~ ^[Yy]$ ]]; then
-    printf "${GR}  [+] Removing installation files and requirements...${RS}\n"
-    rm -f "install.bat" "requirements.txt" 2>/dev/null || true
+    printf "${GR}  [+] Removing installation files and README...${RS}\n"
+    rm -f "install.bat" "tui.bat" "requirements.txt" "README.md" 2>/dev/null || true
     SELF_DELETE=true
     printf "${GR}  [+] Done. Goodbye!${RS}\n"
 else

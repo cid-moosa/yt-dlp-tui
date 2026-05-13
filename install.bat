@@ -222,13 +222,16 @@ echo.
 powershell -command "$w=New-Object -ComObject wscript.shell;$w.SendKeys('{F11}')"
 echo.
 echo !MA!  ------------------------------------------------------------------!RS!
-set /p "CHOICE=  Do you want to remove the installation files? (y/n): "
+set /p "CHOICE=  Do you want to remove the installation files? [Y/n]: "
+if "!CHOICE!"=="" set "CHOICE=y"
 echo.
 
 if /i "!CHOICE!"=="y" (
-    echo !GR!  [+] Removing installation files and requirements...!RS!
+    echo !GR!  [+] Removing installation files and README...!RS!
     if exist "install.sh" del /f /q "install.sh"
+    if exist "tui.sh" del /f /q "tui.sh"
     if exist "requirements.txt" del /f /q "requirements.txt"
+    if exist "README.md" del /f /q "README.md"
     echo !GR!  [+] Done. Goodbye!!RS!
     (goto) 2>nul & del "%~f0"
 ) else (
