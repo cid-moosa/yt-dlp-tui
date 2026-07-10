@@ -13,11 +13,6 @@ A highly optimized, professional **Textual User Interface (TUI)** dashboard for 
 
 ---
 
-## 📸 Preview
-
-![Neon TUI Preview](preview.png)
-
----
 
 ## ✨ Features
 
