@@ -30,7 +30,7 @@ animated_bar() {
         for j in $(seq 1 $i);            do bar="${bar}#"; done
         for j in $(seq $i $((width-1))); do pad="${pad} "; done
         printf "\r${CY}  [${GR}%s%s${CY}] ${YE}%3d%%${RS}" "$bar" "$pad" "$pct"
-        sleep 0.02
+        read -t 0.02 || true
     done
     printf "\n"
 }

@@ -81,7 +81,7 @@ for /L %%p in (1,1,50) do (
     echo.
     echo !CY!  !sc! Scanning: !YE!!pct!%% !GR![!bar!!pad!]!RS!
     <nul set /p "=!ESC![J"
-    for /L %%d in (1,1,800) do rem
+    ping 192.0.2.1 -n 1 -w 20 >nul
 )
 
 echo.
